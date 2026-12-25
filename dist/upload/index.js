@@ -82488,6 +82488,8 @@ function getResultsServiceUrl() {
     return new URL(resultsUrl).origin;
 }
 function isGhes() {
+    // GitCafe serves the artifact service this client calls (its RFC 0008).
+    if (process.env['ACTIONS_RESULTS_URL']) return false;
     const ghUrl = new URL(process.env['GITHUB_SERVER_URL'] || 'https://github.com');
     const hostname = ghUrl.hostname.trimEnd().toUpperCase();
     const isGitHubHost = hostname === 'GITHUB.COM';

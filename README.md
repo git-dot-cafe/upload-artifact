@@ -1,3 +1,6 @@
+> [!NOTE]
+> This is GitHub's [`actions/upload-artifact`](https://github.com/actions/upload-artifact) at `v7.0.2`, published for [GitCafe](https://git.cafe). The only code change lets it run on a server that offers the artifact service (`ACTIONS_RESULTS_URL`): GitHub's own copy stops on every server but GitHub. Use it as `git-dot-cafe/upload-artifact@v7`.
+
 # `@actions/upload-artifact`
 
 > [!WARNING]
